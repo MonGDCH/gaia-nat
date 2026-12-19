@@ -8,6 +8,19 @@
 composer require mongdch/gaia-nat
 ```
 
+发布插件文件（配置、进程与命令支持）：
+
+```bash
+php gaia vendor:publish gaia\nat
+```
+
+发布服务端、客户端启动入口：
+
+```bash
+php gaia nat:bin_server
+php gaia nat:bin_client
+```
+
 ### 使用
 
 1. 服务器端配置`config.php`, 设置`server`项`listen`节点，监听服务器外网访问的端口，默认`8087`。可配合`nginx`反向代理，实现域名访问、端口隐藏。

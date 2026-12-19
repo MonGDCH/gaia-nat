@@ -26,10 +26,7 @@ class Install
      *
      * @var array
      */
-    protected static $file_relation = [
-        'NatServer.php' => 'bin/nat_server.php',
-        'NatClient.php' => 'bin/nat_client.php',
-    ];
+    protected static $file_relation = [];
 
     /**
      * 移动的文件夹
@@ -37,6 +34,7 @@ class Install
      * @var array
      */
     protected static $dir_relation = [
+        'support'   => 'support/nat',
         'process'   => 'support/nat/process',
     ];
 
@@ -110,9 +108,9 @@ class Install
     /**
      * 获取生成的随机key
      *
-     * @return void
+     * @return string
      */
-    protected static function getKey()
+    protected static function getKey():string
     {
         return Common::randString(24, 36, '~!@#{}|$^&*()-_+%`');
     }
